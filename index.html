@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whitby Parking – On‑street Permits, Public Car Parks & Free Parking</title>
+    <meta name="description" content="Plan parking in Whitby, UK. Cheapest on‑street permits (W zones), public car parks with details, and where to find free/seasonal parking.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://whitbyparking.co.uk/">
+    <meta property="og:title" content="Whitby Parking – Permits, Car Parks & Free Parking">
+    <meta property="og:description" content="Cheapest on‑street permits (W zones), public car parks with info, and free/seasonal parking in Whitby.">
+    <meta property="og:image" content="https://whitbyparking.co.uk/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://whitbyparking.co.uk/">
+    <meta property="twitter:title" content="Whitby Parking – Permits, Car Parks & Free Parking">
+    <meta property="twitter:description" content="Cheapest on‑street permits (W zones), public car parks with info, and free/seasonal parking in Whitby.">
+    <meta property="twitter:image" content="https://whitbyparking.co.uk/og-image.jpg">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'whitby-blue': '#1e40af',
+                        'whitby-navy': '#1e3a8a',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "name": "Whitby Parking",
+                "url": "https://whitbyparking.co.uk"
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Is parking free on Sundays in Whitby?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Most on-street parking in Whitby is free on Sundays, but always check individual signs as some areas may have restrictions."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Can I park overnight in Whitby?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Overnight parking is generally allowed in most areas, but check for any specific restrictions on street signs and consider using designated car parks for longer stays."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Where can I buy scratch cards for parking?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Scratch cards can be purchased from local shops, the tourist information center, and online through our website."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .header-shadow {
+            box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+        }
+        .card-hover:hover {
+            transform: translateY(-2px);
+            transition: transform 0.2s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 leading-relaxed">
+
+    <!-- Header / Navbar -->
+    <header id="header" class="bg-white sticky top-0 z-50 transition-shadow duration-300">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-whitby-blue">
+                <a href="#" class="hover:text-whitby-navy transition-colors">Whitby Parking</a>
+            </div>
+            <a href="#on-street-permits"
+               class="bg-whitby-blue hover:bg-whitby-navy text-white px-6 py-2 rounded-lg font-semibold transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-whitby-blue focus:ring-offset-2"
+               aria-label="View on-street permits information">
+                On‑street permits
+            </a>
+        </nav>
+    </header>
+
+    <!-- Top Options Header (Tri Column) -->
+    <section class="bg-white py-12">
+        <div class="container mx-auto px-4">
+            <h1 class="sr-only">Whitby Parking – Choose your option</h1>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- On-street permits -->
+                <div class="rounded-xl border border-gray-200 p-6 shadow-sm">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="inline-flex items-center justify-center h-8 w-8 rounded-full bg-green-100 text-green-700 font-bold">1</span>
+                        <h2 class="text-2xl font-bold text-gray-900">Cheapest – On‑street permits (W zones)</h2>
+                    </div>
+                    <ul class="text-gray-700 space-y-2 mb-4">
+                        <li>Available in person locally</li>
+                        <li>Valid in designated W zones; conditions apply</li>
+                        <li>Spaces not guaranteed – always check signage</li>
+                    </ul>
+                    <div class="flex items-center gap-3">
+                        <a href="#on-street-permits" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-green-600 text-white hover:bg-green-700 font-semibold">Learn more</a>
+                    </div>
+                </div>
+                <!-- Easiest -->
+                <div class="rounded-xl border border-gray-200 p-6 shadow-sm">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="inline-flex items-center justify-center h-8 w-8 rounded-full bg-blue-100 text-blue-700 font-bold">2</span>
+                        <h2 class="text-2xl font-bold text-gray-900">Easiest – Public Car Parks</h2>
+                    </div>
+                    <ul class="text-gray-700 space-y-2 mb-4">
+                        <li>Pay & display</li>
+                        <li>Central and reliable</li>
+                        <li>Short walk to your property</li>
+                        <li>No need to pre‑book</li>
+                    </ul>
+                    <a href="#public-car-parks" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700 font-semibold">View car parks</a>
+                </div>
+                <!-- Free -->
+                <div class="rounded-xl border border-gray-200 p-6 shadow-sm">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="inline-flex items-center justify-center h-8 w-8 rounded-full bg-purple-100 text-purple-700 font-bold">3</span>
+                        <h2 class="text-2xl font-bold text-gray-900">Free (Seasonal / Further Out)</h2>
+                    </div>
+                    <ul class="text-gray-700 space-y-2 mb-4">
+                        <li>North Terrace: free from Nov 1 – Mar 1</li>
+                        <li>Free year‑round streets ~10–15 min walk from centre</li>
+                    </ul>
+                    <a href="#free-parking" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-purple-600 text-white hover:bg-purple-700 font-semibold">See free options</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Removed old key info cards in favor of top tri-column options -->
+
+    <!-- On-street Permits (Section 1) -->
+    <section id="on-street-permits" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-8 text-gray-800">Cheapest – On‑street Parking Permits (W Zones)</h2>
+            <div class="bg-white rounded-xl shadow-sm p-8">
+                <div class="rounded-lg bg-blue-50 border border-blue-200 p-4 mb-6 text-blue-900">
+                    <p class="text-base">
+                        <strong>What is the W zone?</strong> In central Whitby, selected streets allow short‑stay visitor parking using scratch‑card permits (often referred to as the W zone). These permits help visitors park closer to town for limited periods and are intended for overnight visitors staying in eligible holiday accommodation. Permits are available locally, including in person from <strong>Whitby Laundry</strong> for eligible customers. Rules vary by street – always read the roadside signs.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">How it works</h3>
+                        <ul id="onstreet-features" class="space-y-3">
+                            <!-- Populated by JavaScript -->
+                        </ul>
+                        <div class="mt-6 flex flex-wrap gap-4">
+                            
+                            <a href="https://maps.google.com/?q=Whitby%20Laundry%2C%20Well%20Close%20Square%2C%20YO21%203AP" target="_blank" rel="noopener" class="inline-flex items-center px-4 py-3 rounded-lg border border-blue-300 text-blue-800 bg-white hover:bg-blue-50 font-semibold" aria-label="Directions to Whitby Laundry on Google Maps">Directions to Whitby Laundry</a>
+                        </div>
+                        <div class="mt-4 text-sm text-gray-700">
+                            <p class="font-semibold mb-1">Eligibility confirmation required:</p>
+                            <p>I confirm I am an overnight visitor to a valid holiday accommodation participating in the visitor parking permit scheme.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Streets covered</h3>
+                        <ul id="onstreet-streets" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <!-- Populated by JavaScript -->
+                        </ul>
+                        <p class="text-sm text-gray-600 mt-4">Spaces are first‑come, first‑served. Always check local signage for exact restrictions.</p>
+
+                        <div class="mt-6">
+                            <h4 class="text-xl font-semibold mb-2 text-gray-800">W zone streets map</h4>
+                            <figure class="rounded-lg border border-gray-200 bg-white overflow-hidden">
+                                <div class="relative h-64 md:h-80 w-full overflow-hidden rounded-md">
+                                    <img id="wzone-map-img" alt="Map showing highlighted streets within the W parking zone in Whitby" class="w-full h-full object-cover object-left-top select-none" style="object-position: left top;" draggable="false">
+                                    <div id="wzone-map-fallback" class="absolute inset-0 flex items-center justify-center text-center text-gray-600 bg-gray-50">
+                                        <div>
+                                            <p class="font-semibold">Map image not embedded yet</p>
+                                            <p class="text-sm">Replace <code></code> in the script at the bottom with a data URI of your map image.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="px-4 py-2 text-sm text-gray-600">For guidance only. Refer to street signage for exact restrictions.</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Removed seasonal section; information is summarised in Free Parking -->
+
+    <!-- Removed old scratch card section; replaced by On-street Permits -->
+
+    <!-- Public Car Parks Section -->
+    <section id="public-car-parks" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-8 text-gray-800">Public Car Parks</h2>
+            <div class="bg-gray-50 rounded-xl shadow-sm p-8">
+                <p class="text-lg text-gray-700 mb-6">Pay & display car parks in Whitby with basic information and quick directions.</p>
+                <div class="overflow-x-auto">
+                    <table id="car-parks-table" class="w-full bg-white rounded-lg overflow-hidden shadow-sm">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-800">Name</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-800">Address</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-800">Hours</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-800">Tariff</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-800">Max Stay</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-800">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="car-parks-tbody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Parking Section (Section 3) -->
+    <section id="free-parking" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-8 text-gray-800">Free Parking</h2>
+            <div class="bg-white rounded-xl shadow-sm p-8">
+                <p class="text-lg text-gray-700 mb-6">There is free car parking outside the main area of Whitby and seasonal free parking closer to the centre.</p>
+                <div id="free-parking-list" class="space-y-4">
+                    <!-- Populated by JavaScript -->
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="py-16 bg-gradient-to-r from-whitby-blue to-whitby-navy text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Visitor permits available locally</h2>
+            <p class="text-xl mb-8 text-blue-100">Cheapest option for central streets (W zones). Conditions apply; always check signage.</p>
+            
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gray-800">Frequently Asked Questions</h2>
+            <div class="max-w-3xl mx-auto space-y-4">
+                
+                <details class="bg-white rounded-lg shadow-sm">
+                    <summary class="px-6 py-4 font-semibold text-lg cursor-pointer hover:bg-gray-50 focus:outline-none focus:bg-gray-50 transition-colors duration-200">
+                        Is parking free on Sundays in Whitby?
+                    </summary>
+                    <div class="px-6 pb-4 text-gray-700">
+                        <p>Most on-street parking in Whitby is free on Sundays, but always check individual signs as some areas may have restrictions. Car parks may still charge on Sundays.</p>
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-lg shadow-sm">
+                    <summary class="px-6 py-4 font-semibold text-lg cursor-pointer hover:bg-gray-50 focus:outline-none focus:bg-gray-50 transition-colors duration-200">
+                        Can I park overnight in Whitby?
+                    </summary>
+                    <div class="px-6 pb-4 text-gray-700">
+                        <p>Overnight parking is generally allowed in most areas, but check for any specific restrictions on street signs. For longer stays, consider using designated car parks which may offer better security.</p>
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-lg shadow-sm">
+                    <summary class="px-6 py-4 font-semibold text-lg cursor-pointer hover:bg-gray-50 focus:outline-none focus:bg-gray-50 transition-colors duration-200">
+                        Where can I buy scratch cards for parking?
+                    </summary>
+                    <div class="px-6 pb-4 text-gray-700">
+                        <p>Scratch cards can be purchased from local shops, the tourist information center, and online through our website. Many convenience stores and newsagents in Whitby stock them.</p>
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-lg shadow-sm">
+                    <summary class="px-6 py-4 font-semibold text-lg cursor-pointer hover:bg-gray-50 focus:outline-none focus:bg-gray-50 transition-colors duration-200">
+                        Are there special rules for blue badge holders?
+                    </summary>
+                    <div class="px-6 pb-4 text-gray-700">
+                        <p>Blue badge holders can park for up to 3 hours without charge in most pay-and-display areas, provided the badge is clearly displayed. Always check local signs for any specific restrictions.</p>
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-lg shadow-sm">
+                    <summary class="px-6 py-4 font-semibold text-lg cursor-pointer hover:bg-gray-50 focus:outline-none focus:bg-gray-50 transition-colors duration-200">
+                        Is there parking for motorbikes?
+                    </summary>
+                    <div class="px-6 pb-4 text-gray-700">
+                        <p>Motorbikes can generally park in designated motorcycle bays free of charge. In car parks, they usually pay the same rate as cars unless specifically stated otherwise.</p>
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-lg shadow-sm">
+                    <summary class="px-6 py-4 font-semibold text-lg cursor-pointer hover:bg-gray-50 focus:outline-none focus:bg-gray-50 transition-colors duration-200">
+                        Are there EV charging points available?
+                    </summary>
+                    <div class="px-6 pb-4 text-gray-700">
+                        <p>Yes, several car parks in Whitby have electric vehicle charging points. Check individual car park details for availability and charging rates.</p>
+                    </div>
+                </details>
+
+                <details class="bg-white rounded-lg shadow-sm">
+                    <summary class="px-6 py-4 font-semibold text-lg cursor-pointer hover:bg-gray-50 focus:outline-none focus:bg-gray-50 transition-colors duration-200">
+                        Can coaches park in Whitby?
+                    </summary>
+                    <div class="px-6 pb-4 text-gray-700">
+                        <p>Coaches have designated parking areas and must book in advance during peak season. Contact the local council for coach parking arrangements and fees.</p>
+                    </div>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-whitby-blue">Whitby Parking</h3>
+                    <p class="text-gray-300">Your complete guide to parking in Whitby, North Yorkshire.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <nav class="space-y-2">
+                        <a href="#on-street-permits" class="block text-gray-300 hover:text-white transition-colors duration-200">On‑street Permits</a>
+                        <a href="#public-car-parks" class="block text-gray-300 hover:text-white transition-colors duration-200">Public Car Parks</a>
+                        <a href="#free-parking" class="block text-gray-300 hover:text-white transition-colors duration-200">Free Parking</a>
+                        <a href="#faq" class="block text-gray-300 hover:text-white transition-colors duration-200">FAQ</a>
+                    </nav>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Permits</h4>
+                    
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Whitby Parking. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Data and Rendering -->
+    <script>
+        // TODO: Replace these placeholder values with actual data
+        const parkingData = {
+            onStreet: {
+                features: [
+                    "Available from Whitby Laundry and online",
+                    "Valid only in designated W zones",
+                    "Conditions apply (check signage and local rules)"
+                ],
+                streets: [
+                    "Argyle Road",
+                    "Back St Hilda’s Terrace",
+                    "Crescent Avenue",
+                    "Havelock Place",
+                    "Hudson Street",
+                    "John Street",
+                    "Well Cl Square",
+                    "West Terrace"
+                ],
+                laundry: {
+                    name: "Whitby Laundry",
+                    address: "Whitby Laundry, Well Close Square, Whitby, YO21 3AP",
+                    mapsQuery: "Whitby Laundry, Well Close Square, Whitby, YO21 3AP"
+                }
+            },
+            freeParking: [
+                { description: "North Terrace: Free from Nov 1 – Mar 1", notes: "Seasonal free period" },
+                { description: "Free year‑round streets 10–15 minutes from centre", notes: "Arrive early and check local signage" }
+            ],
+            freeAreas: [
+                { name: "Upgang Lane area", notes: "Residential streets beyond W zone", mapsQuery: "Upgang Lane, Whitby" },
+                { name: "Love Lane / Stakesby Road", notes: "Check for local restrictions", mapsQuery: "Love Lane, Whitby" },
+                { name: "Larpool / Prospect Hill (upper)", notes: "Further out; 15–20 min walk", mapsQuery: "Prospect Hill, Whitby" }
+            ],
+            carParks: [
+                { name: "Abbey Car Park", address: "Abbey Lane", postcode: "YO22 4JT", hours: "24/7", tariff: "£2.50/hr", maxStay: "None", notes: "Height limit 2.0m" },
+                { name: "Pavilion Car Park", address: "West Cliff", postcode: "YO21 3EN", hours: "24/7", tariff: "£2.00/hr", maxStay: "12 hours", notes: "Seafront location" },
+                { name: "Morrison's Car Park", address: "Windsor Terrace", postcode: "YO21 1ET", hours: "6am-11pm", tariff: "£1.50/hr", maxStay: "4 hours", notes: "Free for customers" },
+                { name: "Coach Park", address: "Church Lane", postcode: "YO22 4BH", hours: "8am-6pm", tariff: "£15/day", maxStay: "1 day", notes: "Coaches only, book ahead" }
+            ],
+            assets: {
+                // Option A (preferred for single-file): paste a data URI here
+                // Example: 'data:image/png;base64,iVBORw0K...'
+                wZoneMapDataUri: '',
+                // Option B: load a local file placed next to index.html
+                wZoneMapFile: 'Whitby-Parking-Map-2.png'
+            }
+        };
+
+        // Render on-street data
+        function renderOnStreet() {
+            const features = document.getElementById('onstreet-features');
+            const streets = document.getElementById('onstreet-streets');
+            const addrSpan = document.getElementById('onstreet-address');
+            const dirLink = document.getElementById('onstreet-directions');
+            if (features) {
+                features.innerHTML = parkingData.onStreet.features.map(text => `
+                    <li class="flex items-start gap-3">
+                        <span class="mt-1 h-2 w-2 rounded-full bg-green-500"></span>
+                        <span class="text-gray-800">${text}</span>
+                    </li>
+                `).join('');
+            }
+            if (streets) {
+                streets.innerHTML = parkingData.onStreet.streets.map(name => `
+                    <li class="p-2 bg-gray-50 border border-gray-200 rounded flex items-center justify-between gap-3">
+                        <span>${name}</span>
+                        <a class="text-whitby-blue hover:text-whitby-navy text-sm font-medium" target="_blank" rel="noopener" href="https://maps.google.com/?q=${encodeURIComponent(name + ', Whitby')}">Map</a>
+                    </li>
+                `).join('');
+            }
+            // Removed address/directions population (no specific vendor mentioned)
+            // Removed areaMap builder (replaced by inline schematic)
+        }
+
+        // Render free parking list
+        function renderFreeParking() {
+            const container = document.getElementById('free-parking-list');
+            container.innerHTML = parkingData.freeParking.map(item => `
+                <div class="flex items-start space-x-3 p-4 bg-green-50 border border-green-200 rounded-lg">
+                    <div class="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                        <p class="font-medium text-gray-800">${item.description}</p>
+                        <p class="text-sm text-gray-600 mt-1">${item.notes}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render free areas outside W zone
+        function renderFreeAreas() { /* removed examples grid */ }
+
+        // Render car parks table
+        function renderCarParksTable() {
+            const tbody = document.getElementById('car-parks-tbody');
+            tbody.innerHTML = parkingData.carParks.map(park => `
+                <tr class="border-b border-gray-100">
+                    <td class="px-4 py-3 font-medium text-gray-800">${park.name}</td>
+                    <td class="px-4 py-3 text-gray-700">${park.address}</td>
+                    <td class="px-4 py-3 text-gray-700">${park.hours}</td>
+                    <td class="px-4 py-3 text-gray-700 font-medium">${park.tariff}</td>
+                    <td class="px-4 py-3 text-gray-700">${park.maxStay}</td>
+                    <td class="px-4 py-3">
+                        <a href="https://maps.google.com/?q=${encodeURIComponent(park.postcode)}" 
+                           target="_blank" 
+                           rel="noopener"
+                           class="text-whitby-blue hover:text-whitby-navy font-medium text-sm focus:outline-none focus:underline"
+                           aria-label="Get directions to ${park.name}">
+                            Directions
+                        </a>
+                        ${park.notes ? `<br><span class="text-xs text-gray-500">${park.notes}</span>` : ''}
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        // Sticky header functionality
+        function handleScroll() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('header-shadow');
+            } else {
+                header.classList.remove('header-shadow');
+            }
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            renderOnStreet();
+            renderFreeParking();
+            renderFreeAreas();
+            renderCarParksTable();
+
+            // Embed provided map image (data URI) and hide fallback banner
+            const mapImg = document.getElementById('wzone-map-img');
+            const mapFallback = document.getElementById('wzone-map-fallback');
+            if (mapImg) {
+                const DATA_URI = parkingData.assets?.wZoneMapDataUri;
+                const FILE = parkingData.assets?.wZoneMapFile;
+                if (DATA_URI && DATA_URI.startsWith('data:image')) {
+                    mapImg.src = DATA_URI;
+                    if (mapFallback) mapFallback.style.display = 'none';
+                } else if (FILE) {
+                    // Load local file (must reside alongside index.html)
+                    mapImg.src = FILE;
+                    mapImg.onload = () => { if (mapFallback) mapFallback.style.display = 'none'; };
+                    mapImg.onerror = () => { if (mapFallback) mapFallback.style.display = 'flex'; };
+                }
+            }
+            
+            window.addEventListener('scroll', handleScroll);
+
+            // Permit modal logic
+            const modal = document.getElementById('permit-modal');
+            const modalBackdrop = document.getElementById('permit-modal-backdrop');
+            const openButtons = document.querySelectorAll('.js-open-permit-modal'); // now unused if no online sales
+            const closeButtons = document.querySelectorAll('.js-close-permit-modal');
+            const confirmCheckbox = document.getElementById('permit-confirm');
+            const continueBtn = document.getElementById('permit-continue');
+
+            function setModal(open) {
+                if (!modal || !modalBackdrop) return;
+                if (open) {
+                    modal.classList.remove('hidden');
+                    modalBackdrop.classList.remove('hidden');
+                    confirmCheckbox.checked = false;
+                    continueBtn.setAttribute('disabled', 'disabled');
+                    continueBtn.classList.add('opacity-50', 'cursor-not-allowed');
+                } else {
+                    modal.classList.add('hidden');
+                    modalBackdrop.classList.add('hidden');
+                }
+            }
+
+            openButtons.forEach(btn => btn.addEventListener('click', () => setModal(true)));
+            closeButtons.forEach(btn => btn.addEventListener('click', () => setModal(false)));
+            if (modalBackdrop) modalBackdrop.addEventListener('click', () => setModal(false));
+            if (confirmCheckbox && continueBtn) {
+                confirmCheckbox.addEventListener('change', () => {
+                    if (confirmCheckbox.checked) {
+                        continueBtn.removeAttribute('disabled');
+                        continueBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+                    } else {
+                        continueBtn.setAttribute('disabled', 'disabled');
+                        continueBtn.classList.add('opacity-50', 'cursor-not-allowed');
+                    }
+                });
+                continueBtn.addEventListener('click', () => {
+                    if (!confirmCheckbox.checked) return;
+                    window.open('{{TICKET_CHECKOUT_URL}}', '_blank', 'noopener');
+                    setModal(false);
+                });
+            }
+        });
+
+        // Keyboard navigation for details elements
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && e.target.tagName === 'SUMMARY') {
+                e.target.click();
+            }
+        });
+    </script>
+
+    <!-- Permit Modal -->
+    <div id="permit-modal-backdrop" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+    <div id="permit-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div class="w-full max-w-xl bg-white rounded-xl shadow-xl overflow-hidden">
+            <div class="px-6 py-4 border-b border-gray-100 flex items-center justify-between">
+                <h3 class="text-xl font-semibold text-gray-900">Before you continue</h3>
+                <button type="button" class="js-close-permit-modal text-gray-500 hover:text-gray-700 focus:outline-none" aria-label="Close">✕</button>
+            </div>
+            <div class="px-6 py-5 space-y-4">
+                <p class="text-gray-700">Visitor permits are intended for overnight visitors staying at holiday accommodation participating in the visitor parking permit scheme.</p>
+                <label class="flex items-start gap-3">
+                    <input id="permit-confirm" type="checkbox" class="mt-1 h-5 w-5 rounded border-gray-300 text-whitby-blue focus:ring-whitby-blue">
+                    <span class="text-gray-800">I confirm I am an overnight visitor to a valid holiday accommodation participating in the visitor parking permit scheme.</span>
+                </label>
+            </div>
+            <div class="px-6 py-4 bg-gray-50 flex items-center justify-end gap-3">
+                <button type="button" class="js-close-permit-modal px-4 py-2 rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-100">Cancel</button>
+                <button id="permit-continue" type="button" class="px-4 py-2 rounded-lg bg-whitby-blue text-white hover:bg-whitby-navy opacity-50 cursor-not-allowed" disabled>Continue</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
